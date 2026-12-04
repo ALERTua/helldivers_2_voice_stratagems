@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.12"
 resolution-markers = [
     "python_full_version >= '3.13'",
@@ -396,16 +396,16 @@ wheels = [
 
 [[package]]
 name = "speechrecognition"
-version = "3.17.0"
+version = "3.18.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "audioop-lts", marker = "python_full_version >= '3.13'" },
     { name = "standard-aifc", marker = "python_full_version >= '3.13'" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ae/91/442c0ec260ad94ec1f6cae74fa065811f0e4416e4dc38f658ee1052498e4/speechrecognition-3.17.0.tar.gz", hash = "sha256:bd7e609c2ebea1680e75fc5dfbd8b44388c316f134c8d44fa2a30c0f50b346be", size = 32859772, upload-time = "2026-06-17T11:16:52.132Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/eb/9a/b2f1af30f231e090500ec9a0ac0654f883ee57969b654905e213882a1f79/speechrecognition-3.18.0.tar.gz", hash = "sha256:f1c71e145a228848c245816c0b392df7af19a80c62ee8003a85abf063eafdc9c", size = 32870025, upload-time = "2026-11-29T04:59:22.474Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/aa/e7/13e260a9cb53a40177783a882ebdfa437b2414fa21ca6f1cb8d9043b3fc9/speechrecognition-3.17.0-py3-none-any.whl", hash = "sha256:754f2cd9d7fbeff5e05ad91b906350cb7983fd2ef82002d91e117ac44aa94efa", size = 32855722, upload-time = "2026-06-17T11:16:49.316Z" },
+    { url = "https://files.pythonhosted.org/packages/f4/c8/656a14d94bfbe4825aa2116fcad60d111baafb9d43ba9cf94cd3419cf73e/speechrecognition-3.18.0-py3-none-any.whl", hash = "sha256:cc8cf4312c510888199e06f1f354b462404c08cac5c7b5a92f904e60c6e1499a", size = 32857213, upload-time = "2026-11-29T04:59:19.28Z" },
 ]
 
 [[package]]
